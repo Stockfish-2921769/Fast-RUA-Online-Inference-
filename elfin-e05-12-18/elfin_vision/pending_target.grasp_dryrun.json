@@ -1,0 +1,73 @@
+{
+  "created": "2026-12-09T11:52:11",
+  "source_result": "/home/nvidia/Desktop/haoran/elfin_vision/results/20261209_115125/result.json",
+  "target_cam_m": [
+    -0.133658,
+    0.125641,
+    0.530477
+  ],
+  "target_base_m": [
+    0.441376,
+    -0.523671,
+    0.24686
+  ],
+  "standoff_m": 0.2045,
+  "hover_m": 0.03,
+  "tool_z_offset_m": 0.1745,
+  "tcp_name": "TCP",
+  "action": "grasp",
+  "descent_confirmed": false,
+  "box_grasp": {
+    "long_m": 0.09686065139550418,
+    "short_m": 0.054768817020327654,
+    "long_axis_base_xy": [
+      0.8200835020191242,
+      0.5722438725893438
+    ],
+    "short_axis_base_xy": [
+      -0.5722438725893438,
+      0.8200835020191242
+    ],
+    "close_angle_base_deg": -55.09315349808176,
+    "center_base_xy_m": [
+      0.4463877184755258,
+      -0.5214055868042955
+    ],
+    "center_source": "Base XY PCA boundary midpoint 1%~99%",
+    "point_mean_base_xy_m": [
+      0.441375546210506,
+      -0.5236708137824251
+    ],
+    "collision_width_m": 0.05755492042714628,
+    "collision_percentile": [
+      0.1,
+      99.9
+    ],
+    "height_m": 0.04995451564247888,
+    "bottom_m": 0.20417243938398344,
+    "top_m": 0.2541269550264623,
+    "height_source": "pointcloud Base Z 1%~99%",
+    "point_count": 4045,
+    "projection_percentile": [
+      1,
+      99
+    ],
+    "source": "mask_pointcloud.ply + eye_to_hand + PCA"
+  },
+  "approach": {
+    "mode": "vec",
+    "vector": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "calib_file": "/home/nvidia/Desktop/haoran/elfin_vision/eye_to_hand.json",
+  "config_file": "/home/nvidia/Desktop/haoran/elfin_vision/config_elfin.json",
+  "grasp_config_signature": "08fa72b7e39441e29d95d6f70d24efeb5c40ecdae69bbc4ceb5d574a1f4c64e6",
+  "timing": {
+    "t0_search": null,
+    "t_publish_done": 1796788331.1829994,
+    "publish_elapsed_ms": 48.9
+  }
+}

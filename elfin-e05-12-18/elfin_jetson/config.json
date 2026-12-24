@@ -1,0 +1,63 @@
+{
+    "_说明": "Jetson 侧 Elfin 控制参数。改完不用动代码，直接跑示例即可。",
+    "network": {
+        "_host": "控制器 IP：Mini 电箱出厂常用 192.168.0.10；以示教器 菜单->管理->网络 里显示的为准",
+        "host": "192.168.0.10",
+        "port": 10003,
+        "connect_timeout_s": 5.0,
+        "command_timeout_s": 15.0,
+        "heartbeat": true
+    },
+    "robot": {
+        "_tcp_name": "工具坐标名，必须与示教器 配置->设置TCP 里的名字一致，出厂常为 TCP",
+        "tcp_name": "TCP",
+        "_ucs_name": "用户坐标名，默认为 Base",
+        "ucs_name": "Base",
+        "box_id": 0,
+        "robot_id": 0
+    },
+    "motion": {
+        "_说明": "关节：°/s、°/s²；直线：mm/s、mm/s²；首次联调请把速度压到 10~20",
+        "speed_joint": 20.0,
+        "accel_joint": 60.0,
+        "speed_line": 50.0,
+        "accel_line": 150.0,
+        "max_speed_joint": 90.0,
+        "max_speed_line": 300.0,
+        "_override_percent": "控制器全局速度比例 1~100，示例里会再设一次",
+        "override_percent": 30,
+        "wait_timeout_s": 120.0,
+        "_max_step": "单次运动的最大关节角变化/直线位移，防止一个坏点位把机械臂甩出去",
+        "max_step_deg": 45.0,
+        "max_step_mm": 100.0
+    },
+    "limits": {
+        "_说明": "E05（Elfin 5kg）真实关节范围，来源：Elfin软件操作说明书V6.4 第50页『Elfin 5kg 默认的关节角度范围』（2026-10-23 核对）。注意 J2/J3 比 ±175 更紧",
+        "joint_min": [
+            -360.0,
+            -135.0,
+            -153.0,
+            -360.0,
+            -180.0,
+            -360.0
+        ],
+        "joint_max": [
+            360.0,
+            135.0,
+            153.0,
+            360.0,
+            180.0,
+            360.0
+        ],
+        "_cartesian": "可选：填 [xmin,ymin,zmin] / [xmax,ymax,zmax] 后，直线运动目标点会被限制在这个盒子里",
+        "cartesian_min": null,
+        "cartesian_max": null
+    },
+    "io": {
+        "_说明": "末端 IO 为 3 路 DI + 3 路 DO（PNP，单路 0.4A，且无过流保护）；电箱 IO 为 8 路 DI + 8 路 DO（PNP，单路 1A）",
+        "end_do_count": 3,
+        "end_di_count": 3,
+        "box_do_count": 8,
+        "box_di_count": 8
+    }
+}

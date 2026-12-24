@@ -1,0 +1,77 @@
+{
+    "_说明": "尖点触碰试验。与 elfin_vision、elfin_jetson 同级。示教器必须是法兰 TCP 全 0。工具偏移用 TCP_4。",
+    "elfin_home": "../elfin_jetson",
+    "network": {
+        "host": "192.168.0.10",
+        "port": 10003,
+        "connect_timeout_s": 5.0,
+        "command_timeout_s": 15.0,
+        "heartbeat": true
+    },
+    "robot": {
+        "tcp_name": "TCP",
+        "_工具": "TCP_4 尖点 1.645,-2.243,190.078 mm。不要在示教器上启用 TCP_4 再跑本程序。",
+        "flange_to_tip_m": 0.190078,
+        "first_hover_m": 0.30,
+        "wrist_look_m": 0.30,
+        "_第一段": "335 算出三维（含高度）。第一段运动只把腕部转到桌面XY上方能看见。第二段腕部只修XY，Z锁335。",
+        "tip_hover_m": 0.03,
+        "touch_clearance_m": 0.002,
+        "ucs_name": "Base",
+        "box_id": 0,
+        "robot_id": 0
+    },
+    "motion": {
+        "speed_joint": 30.0,
+        "accel_joint": 80.0,
+        "speed_line": 40.0,
+        "accel_line": 150.0,
+        "max_speed_joint": 90.0,
+        "max_speed_line": 200.0,
+        "override_percent": 15,
+        "_倍率": "界面三段各一条 15～60%，默认 15%。仅当前段亮起可调。「默认」恢复 15%。",
+        "wait_timeout_s": 180.0,
+        "max_step_deg": 120.0,
+        "max_step_mm": 800.0
+    },
+    "limits": {
+        "joint_min": [-360.0, -135.0, -153.0, -360.0, -180.0, -360.0],
+        "joint_max": [360.0, 135.0, 153.0, 360.0, 180.0, 360.0],
+        "cartesian_min": null,
+        "cartesian_max": null
+    },
+    "app": {
+        "watch_interval_s": 0.5,
+        "confirm_when_tty": false,
+        "power_on": true,
+        "enable": true,
+        "speed_first": 80.0,
+        "speed_second": 50.0,
+        "speed_touch": 30.0,
+        "speed_line": 30.0,
+        "_速度": "指令mm/s：第一段80、腕部悬停50、下降30，再乘该段倍率。默认15%。"
+    },
+    "rod_tip": {
+        "_说明": "细杆尖端：不用尖端中心深度。RGB 顶端像素 + 杆身有效点云拟合轴线，射线与轴线最近点。有效点不足或视线几乎平行则失败，提示斜视。",
+        "min_valid_points": 40,
+        "min_valid_fraction": 0.08,
+        "max_ray_axis_gap_mm": 12.0,
+        "skip_tip_pixels": 4,
+        "shaft_length_frac": 0.40,
+        "roi_width_scale": 2.2,
+        "parallel_dot_max": 0.97,
+        "max_pca_rms_mm": 6.0,
+        "oblique_hint_deg": 25.0,
+        "table_raise_m": 0.008
+    },
+    "gripper": {
+        "force": 40,
+        "speed": 60,
+        "descend_speed_mm_s": 15.0,
+        "grip_timeout_s": 15.0,
+        "xy_compensation": {
+            "distance_m": 0,
+            "flange_xy_m": [0.001645, -0.002243]
+        }
+    }
+}

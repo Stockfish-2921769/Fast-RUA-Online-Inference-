@@ -1,0 +1,97 @@
+{
+    "_说明": "elfin_vision 应用配置。network/robot/motion 与 elfin_jetson 的 config.json 同构（直接喂给 ElfinRobot）；app 为本应用专属。elfin_home 指向 elfin_jetson 工程目录（相对本文件，也可用环境变量 ELFIN_HOME 覆盖）。",
+    "elfin_home": "../elfin_jetson",
+    "network": {
+        "host": "192.168.0.10",
+        "port": 10003,
+        "connect_timeout_s": 5.0,
+        "command_timeout_s": 15.0,
+        "heartbeat": true
+    },
+    "robot": {
+        "_tcp_name": "程序仍用法兰零偏置TCP，不在控制器新建/切换工具。四点标的是测试针尖(0.956,-4.125,197.955)mm；使用时Z减去尖针长度29.5mm，flange_to_tip_m=0.168455。不要用旧TCP_1，不要叠加示教器TCP_2。",
+        "tcp_name": "TCP",
+        "_高度设置": "只在本文件修改，单位米。tip_hover_m 是爪尖相对盒面的悬停高度；flange_to_tip_m 是闭合点Z（四点针尖Z减尖针长度）。standoff 自动计算。box_top_z_min/max 是工作台盒顶合理范围，相机算出的盒顶超出则禁止运动。修改后重启抓取程序并重新预演。",
+        "flange_to_tip_m": 0.168455,
+        "tip_hover_m": 0.03,
+        "box_top_z_min_m": 0.25,
+        "box_top_z_max_m": 0.70,
+        "ucs_name": "Base",
+        "box_id": 0,
+        "robot_id": 0
+    },
+    "motion": {
+        "_说明": "指向运动的直线参数。max_step_mm 放宽到 600：悬停点距当前位姿通常较远；override_percent 首跑压在 20",
+        "speed_joint": 30.0,
+        "accel_joint": 80.0,
+        "speed_line": 60.0,
+        "accel_line": 150.0,
+        "max_speed_joint": 90.0,
+        "max_speed_line": 200.0,
+        "override_percent": 20,
+        "wait_timeout_s": 180.0,
+        "max_step_deg": 120.0,
+        "max_step_mm": 600.0
+    },
+    "limits": {
+        "_说明": "E05 真实关节范围（Elfin软件操作说明书V6.4 第50页 Elfin 5kg 默认值，2026-10-23 核对）",
+        "joint_min": [
+            -360.0,
+            -135.0,
+            -153.0,
+            -360.0,
+            -180.0,
+            -360.0
+        ],
+        "joint_max": [
+            360.0,
+            135.0,
+            153.0,
+            360.0,
+            180.0,
+            360.0
+        ],
+        "cartesian_min": null,
+        "cartesian_max": null
+    },
+    "app": {
+        "_说明": "watch 轮询间隔；confirm_when_tty 已默认 false（2026-10-27 用户决定：现场有人值守急停，免确认；恢复确认改回 true）；speed_line 为指向运动速度 mm/s",
+        "watch_interval_s": 0.5,
+        "confirm_when_tty": false,
+        "power_on": true,
+        "enable": true,
+        "speed_line": 50.0,
+        "_speed_line": "悬停平移/对齐速度从40提高到50mm/s；下降单独读取gripper.descend_speed_mm_s。"
+    },
+    "gripper": {
+        "_说明": "PGI-140-80 最大开口80mm。effective_length_m=0.027（最下到垫子上方）和 groove_from_tip_m=0.054（最下到凹面）均为用户2026-12-07实测的工具尺寸，不是手册标称值。接触中心优先对准盒侧中点；高盒若凹面会碰盒顶则上移接触段，短盒按盒高比例保留上下余量。max_opening_m用于开口能力校验；force控制夹持力/松紧，speed控制夹爪速度，descend_speed_mm_s控制机械臂下降，grip_timeout_s控制反馈等待；grasp_check_min_pos/open_min_pos是反馈阈值不是松紧。2026-12-07旧y轴假设实物对角线下降后改为x并默认只悬停核对；jaw_rz_offset_deg用于连续安装角补偿。2026-12-08起保持alignment_check_only=true时，GUI悬停核对后的二次确认只对同次点云单次放行下降，不改写本配置。",
+        "max_opening_m": 0.08,
+        "effective_length_m": 0.027,
+        "groove_from_tip_m": 0.054,
+        "safety_margin_max_m": 0.003,
+        "safety_margin_ratio": 0.1,
+        "jaw_close_local_axis": "x",
+        "jaw_rz_offset_deg": 20.428,
+        "alignment_tolerance_deg": 2.0,
+        "alignment_check_only": true,
+        "force": 40,
+        "speed": 60,
+        "descend_speed_mm_s": 30.0,
+        "grip_timeout_s": 15.0,
+        "grasp_check_min_pos": 50,
+        "open_min_pos": 900,
+        "home_before_grasp": true,
+        "max_grasp_width_m": 0.0798,
+        "jaw_side_clearance_m": 0.0001,
+        "center_uncertainty_m": 0,
+        "_横向居中与间隙": "2026-12-17起flange_xy_m为四点针尖XY（米）；Z在flange_to_tip_m中已减尖针29.5mm。distance_m经验12mm改为0。",
+        "_开口保护": "max_opening_m=物理80mm；max_grasp_width_m=79.8mm硬上限；jaw_side_clearance_m=每侧0.1mm。按0.1%~99.9%包络和居中不确定量检查，不以名义短边代替。",
+        "_高度策略": "先用min(safety_margin_max_m,盒高*safety_margin_ratio)计算上下/凹面余量。中点为首选，不是硬约束；凹面有碰撞风险时整体上移到盒顶+余量-凹面距爪尖。effective_length_m=0.027和groove_from_tip_m=0.054保留此前实测值，不擅自改为口头约3厘米。",
+        "xy_compensation": {
+            "distance_m": 0,
+            "flange_xy_m": [0.000956, -0.004125],
+            "reference_rz_deg": 5.328598062578095,
+            "boundary_guard_deg": 5.0
+        }
+    }
+}

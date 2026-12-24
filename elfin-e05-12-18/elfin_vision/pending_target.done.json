@@ -1,0 +1,188 @@
+{
+  "created": "2026-12-14T19:10:56",
+  "source_result": "/home/nvidia/Desktop/haoran/elfin_vision/results/20261214_190752/result.json",
+  "target_cam_m": [
+    -0.163932,
+    0.18372,
+    0.57209
+  ],
+  "target_base_m": [
+    0.421485,
+    -0.513446,
+    0.172556
+  ],
+  "standoff_m": 0.2045,
+  "hover_m": 0.03,
+  "tool_z_offset_m": 0.1745,
+  "tcp_name": "TCP",
+  "action": "grasp",
+  "descent_confirmed": true,
+  "box_grasp": {
+    "long_m": 0.10098572778949302,
+    "short_m": 0.05320476656140736,
+    "long_axis_base_xy": [
+      0.9999477941178762,
+      -0.010218074123511636
+    ],
+    "short_axis_base_xy": [
+      0.010218074123511636,
+      0.9999477941178762
+    ],
+    "close_angle_base_deg": 89.41453728973642,
+    "center_base_xy_m": [
+      0.4280770943588958,
+      -0.5100354265086336
+    ],
+    "center_source": "Base XY PCA boundary midpoint 1%~99%",
+    "point_mean_base_xy_m": [
+      0.42148496454138634,
+      -0.5134462159731812
+    ],
+    "collision_width_m": 0.056917709333825346,
+    "collision_percentile": [
+      0.1,
+      99.9
+    ],
+    "height_m": 0.05399153348580968,
+    "bottom_m": 0.13081550569377015,
+    "top_m": 0.18480703917957983,
+    "height_source": "pointcloud Base Z 1%~99%",
+    "point_count": 4534,
+    "projection_percentile": [
+      1,
+      99
+    ],
+    "source": "mask_pointcloud.ply + eye_to_hand + PCA"
+  },
+  "approach": {
+    "mode": "vec",
+    "vector": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "calib_file": "/home/nvidia/Desktop/haoran/elfin_vision/eye_to_hand.json",
+  "config_file": "/home/nvidia/Desktop/haoran/elfin_vision/config_elfin.json",
+  "grasp_config_signature": "73f8c2367d331613bb844da93c8c8971f0f1335a9499933058a7e8d57a93ce15",
+  "timing": {
+    "t0_search": null,
+    "t_publish_done": 1797246656.6151507,
+    "publish_elapsed_ms": 59.1
+  },
+  "runtime_log": "/home/nvidia/Desktop/haoran/elfin_vision/results/20261214_190752/grasp_runtime.log",
+  "grasp_result": {
+    "ok": true,
+    "stage": "done",
+    "message": "抓取完成，抬升后仍保持夹持",
+    "position_per_mille": 529,
+    "grip_state": 2,
+    "box_grasp": {
+      "long_m": 0.10098572778949302,
+      "short_m": 0.05320476656140736,
+      "long_axis_base_xy": [
+        0.9999477941178762,
+        -0.010218074123511636
+      ],
+      "short_axis_base_xy": [
+        0.010218074123511636,
+        0.9999477941178762
+      ],
+      "close_angle_base_deg": 89.41453728973642,
+      "center_base_xy_m": [
+        0.4280770943588958,
+        -0.5100354265086336
+      ],
+      "center_source": "Base XY PCA boundary midpoint 1%~99%",
+      "point_mean_base_xy_m": [
+        0.42148496454138634,
+        -0.5134462159731812
+      ],
+      "collision_width_m": 0.056917709333825346,
+      "collision_percentile": [
+        0.1,
+        99.9
+      ],
+      "height_m": 0.05399153348580968,
+      "bottom_m": 0.13081550569377015,
+      "top_m": 0.18480703917957983,
+      "height_source": "pointcloud Base Z 1%~99%",
+      "point_count": 4534,
+      "projection_percentile": [
+        1,
+        99
+      ],
+      "source": "mask_pointcloud.ply + eye_to_hand + PCA"
+    },
+    "grasp_target_base_m": [
+      0.42400385814041547,
+      -0.4987478782049293,
+      0.18480703917957983
+    ],
+    "uncompensated_target_base_m": [
+      0.4280770943588958,
+      -0.5100354265086336,
+      0.18480703917957983
+    ],
+    "xy_compensation": {
+      "mode": "reference_half_plane",
+      "distance_m": -0.012,
+      "reference_rz_deg": 5.328598062578095,
+      "axis_rz_deg": -70.15746271026359,
+      "boundary_guard_deg": 5.0,
+      "offset_base_m": [
+        -0.0040732362184803415,
+        0.011287548303704396
+      ]
+    },
+    "geometry_version": "axis-xy-comp-v8",
+    "gripper_force_setting_percent": 40,
+    "opening_clearance": {
+      "checked_width_m": 0.056917709333825346,
+      "max_grasp_width_m": 0.0798,
+      "available_opening_m": 0.08,
+      "jaw_side_clearance_m": 0.0001,
+      "center_uncertainty_m": 0.0,
+      "worst_side_clearance_m": 0.011541145333087328,
+      "can_descend": true,
+      "refusal_reason": null
+    },
+    "contact_geometry": {
+      "box_height_m": 0.05399153348580968,
+      "box_bottom_m": 0.13081550569377015,
+      "box_top_m": 0.18480703917957983,
+      "box_side_center_m": 0.15781127243667498,
+      "contact_center_m": 0.15781127243667498,
+      "contact_center_shift_m": 0.0,
+      "contact_bottom_m": 0.14431127243667496,
+      "contact_top_m": 0.17131127243667496,
+      "preferred_tip_m": 0.14431127243667496,
+      "contact_strategy": "box_midpoint",
+      "contact_strategy_text": "侧面中点：当前凹面余量足够",
+      "effective_length_m": 0.027,
+      "groove_from_tip_m": 0.054,
+      "used_length_m": 0.027,
+      "safety_margin_m": 0.003,
+      "bottom_clearance_m": 0.013495766742904813,
+      "top_clearance_m": 0.013495766742904869,
+      "groove_clearance_m": 0.013504233257095127,
+      "tip_grasp_m": 0.14431127243667496,
+      "descent_m": 0.07049576674290486,
+      "height_source": "pointcloud Base Z 1%~99%"
+    },
+    "target_rz_deg": 109.84253728973641,
+    "initial_rz_deg": 109.843,
+    "actual_hover_pose": [
+      424.006,
+      -498.74,
+      389.31,
+      -179.999,
+      -0.0,
+      109.843
+    ],
+    "alignment_error_deg": 0.0009999999999763531,
+    "alignment_error_scope": "robot_command_pose_readback",
+    "visual_alignment_error_deg": null,
+    "descent_confirmed": true
+  }
+}

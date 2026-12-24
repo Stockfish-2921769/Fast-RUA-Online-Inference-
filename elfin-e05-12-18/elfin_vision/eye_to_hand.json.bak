@@ -1,0 +1,10 @@
+{
+    "_说明": "模板：Gemini 335 相机 → Elfin E05 基座的外参（eye-to-hand）。重标定后用真实值替换 rotation/translation，并把 robot 字段改为 elfin_e05（publish_target.py 的防呆检查依赖它）。rotation 为 3x3 旋转矩阵，translation 为平移（米）。当前为单位阵占位。",
+    "robot": "pending_recalibration",
+    "rotation": [
+        [1.0, 0.0, 0.0],
+        [0.0, 1.0, 0.0],
+        [0.0, 0.0, 1.0]
+    ],
+    "translation": [0.0, 0.0, 0.0]
+}

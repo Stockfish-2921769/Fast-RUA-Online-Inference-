@@ -1,0 +1,12 @@
+{
+  "created": "2026-12-18",
+  "controller_tcp_name": "TCP_4",
+  "note": "示教器四点结果是夹持尖端物体的尖点相对法兰。程序运动时仍用名称 TCP、XYZ 全 0，把本数组当工具偏移。手眼 eye_in_hand.json 父系法兰全 0。",
+  "tcp_4_tip_mm_deg": [-0.592, 0.828, 203.989, 0.0, 0.0, 0.0],
+  "probe": {
+    "length_mm": 42.5,
+    "diameter_mm": 5.2,
+    "tip_from_closing_center_mm": {"along_grip_mm": 21.0, "across_grip_mm": 10.0},
+    "gripper_end_to_flange_mm_range": [165.0, 167.0]
+  }
+}
