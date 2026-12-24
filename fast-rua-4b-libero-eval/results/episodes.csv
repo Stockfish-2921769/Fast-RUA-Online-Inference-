@@ -1,0 +1,90 @@
+run,temperature_top_p,suite,task,seed,success,steps,step_limit,turns,seconds,median_latency_s,max_prompt_tokens,instruction
+trial,0.0 / 1.0,libero_spatial,libero_spatial_t0,0,True,120,220,8,41.3,2.18,13484,Pick the akita black bowl between the plate and the ramekin and place it on the plate
+pilot_greedy,0.0 / 1.0,libero_10,libero_10_t0,0,True,321,520,12,43.1,2.2,17457,put both the alphabet soup and the tomato sauce in the basket
+pilot_greedy,0.0 / 1.0,libero_10,libero_10_t0,1,True,335,520,12,41.5,2.11,17623,put both the alphabet soup and the tomato sauce in the basket
+pilot_greedy,0.0 / 1.0,libero_10,libero_10_t0,2,True,334,520,12,43.0,2.12,17744,put both the alphabet soup and the tomato sauce in the basket
+pilot_greedy,0.0 / 1.0,libero_goal,libero_goal_t0,0,True,156,300,9,27.8,1.69,14303,Open the middle layer of the drawer
+pilot_greedy,0.0 / 1.0,libero_goal,libero_goal_t0,1,True,121,300,8,25.6,1.94,14067,Open the middle layer of the drawer
+pilot_greedy,0.0 / 1.0,libero_goal,libero_goal_t0,2,False,300,300,15,57.4,3.06,25987,Open the middle layer of the drawer
+pilot_greedy,0.0 / 1.0,libero_object,libero_object_t0,0,True,155,280,6,24.8,2.22,12561,Pick the alphabet soup and place it in the basket
+pilot_greedy,0.0 / 1.0,libero_object,libero_object_t0,1,True,157,280,7,26.8,2.08,13101,Pick the alphabet soup and place it in the basket
+pilot_greedy,0.0 / 1.0,libero_object,libero_object_t0,2,True,156,280,7,27.8,2.07,13261,Pick the alphabet soup and place it in the basket
+pilot_greedy,0.0 / 1.0,libero_spatial,libero_spatial_t0,0,True,120,220,8,26.7,1.84,13484,Pick the akita black bowl between the plate and the ramekin and place it on the plate
+pilot_greedy,0.0 / 1.0,libero_spatial,libero_spatial_t0,1,True,131,220,8,29.7,2.09,13536,Pick the akita black bowl between the plate and the ramekin and place it on the plate
+pilot_greedy,0.0 / 1.0,libero_spatial,libero_spatial_t0,2,True,124,220,7,28.5,2.22,13025,Pick the akita black bowl between the plate and the ramekin and place it on the plate
+pilot_official,1.0 / 0.95,libero_10,libero_10_t0,0,True,382,520,13,49.4,2.27,17319,put both the alphabet soup and the tomato sauce in the basket
+pilot_official,1.0 / 0.95,libero_10,libero_10_t0,1,True,313,520,8,40.4,2.73,15697,put both the alphabet soup and the tomato sauce in the basket
+pilot_official,1.0 / 0.95,libero_10,libero_10_t0,2,True,302,520,10,42.0,2.6,16283,put both the alphabet soup and the tomato sauce in the basket
+pilot_official,1.0 / 0.95,libero_goal,libero_goal_t0,0,True,168,300,8,27.5,1.74,13663,Open the middle layer of the drawer
+pilot_official,1.0 / 0.95,libero_goal,libero_goal_t0,1,True,174,300,10,35.3,2.11,15933,Open the middle layer of the drawer
+pilot_official,1.0 / 0.95,libero_goal,libero_goal_t0,2,True,131,300,9,27.2,1.71,14473,Open the middle layer of the drawer
+pilot_official,1.0 / 0.95,libero_object,libero_object_t0,0,True,158,280,8,27.4,1.96,13017,Pick the alphabet soup and place it in the basket
+pilot_official,1.0 / 0.95,libero_object,libero_object_t0,1,True,157,280,7,27.4,2.13,12942,Pick the alphabet soup and place it in the basket
+pilot_official,1.0 / 0.95,libero_object,libero_object_t0,2,True,161,280,8,28.7,2.19,13490,Pick the alphabet soup and place it in the basket
+pilot_official,1.0 / 0.95,libero_spatial,libero_spatial_t0,0,False,220,220,12,45.9,2.22,17681,Pick the akita black bowl between the plate and the ramekin and place it on the plate
+pilot_official,1.0 / 0.95,libero_spatial,libero_spatial_t0,1,False,220,220,8,35.1,2.5,14461,Pick the akita black bowl between the plate and the ramekin and place it on the plate
+pilot_official,1.0 / 0.95,libero_spatial,libero_spatial_t0,2,True,137,220,7,29.6,2.49,13185,Pick the akita black bowl between the plate and the ramekin and place it on the plate
+full40,1.0 / 0.95,libero_10,libero_10_t0,0,True,320,520,10,41.7,2.4,15798,put both the alphabet soup and the tomato sauce in the basket
+full40,1.0 / 0.95,libero_10,libero_10_t1,0,False,520,520,17,70.0,2.61,22060,put both the cream cheese box and the butter in the basket
+full40,1.0 / 0.95,libero_10,libero_10_t2,0,False,520,520,17,69.7,2.89,22840,turn on the stove and put the moka pot on it
+full40,1.0 / 0.95,libero_10,libero_10_t3,0,False,520,520,40,168.6,3.33,37912,put the black bowl in the bottom drawer of the cabinet and close it
+full40,1.0 / 0.95,libero_10,libero_10_t4,0,False,520,520,17,77.8,2.79,22160,put the white mug on the left plate and put the yellow and white mug on the right plate
+full40,1.0 / 0.95,libero_10,libero_10_t5,0,False,520,520,31,105.9,2.31,28757,pick up the book and place it in the back compartment of the caddy
+full40,1.0 / 0.95,libero_10,libero_10_t6,0,True,313,520,8,35.4,2.42,14018,put the white mug on the plate and put the chocolate pudding to the right of the plate
+full40,1.0 / 0.95,libero_10,libero_10_t7,0,True,328,520,12,44.6,2.4,17132,put both the alphabet soup and the cream cheese box in the basket
+full40,1.0 / 0.95,libero_10,libero_10_t8,0,False,520,520,20,69.6,2.53,21854,put both moka pots on the stove
+full40,1.0 / 0.95,libero_10,libero_10_t9,0,False,520,520,20,68.5,2.33,22453,put the yellow and white mug in the microwave and close it
+full40,1.0 / 0.95,libero_goal,libero_goal_t0,0,True,153,300,8,26.0,1.74,13590,Open the middle layer of the drawer
+full40,1.0 / 0.95,libero_goal,libero_goal_t1,0,True,119,300,7,26.4,1.76,12695,Put the bowl on the stove
+full40,1.0 / 0.95,libero_goal,libero_goal_t2,0,False,300,300,14,48.4,2.44,18015,Put the wine bottle on the top of the drawer
+full40,1.0 / 0.95,libero_goal,libero_goal_t3,0,False,300,300,13,46.9,2.51,17737,Open the top layer of the drawer and put the bowl inside
+full40,1.0 / 0.95,libero_goal,libero_goal_t4,0,True,153,300,6,27.0,2.66,13374,Put the bowl on the top of the drawer
+full40,1.0 / 0.95,libero_goal,libero_goal_t5,0,True,114,300,4,18.9,2.46,10846,Push the plate to the front of the stove
+full40,1.0 / 0.95,libero_goal,libero_goal_t6,0,True,126,300,7,28.2,2.48,13460,Put the cream cheese on the bowl
+full40,1.0 / 0.95,libero_goal,libero_goal_t7,0,True,95,300,7,27.1,2.14,13214,Turn on the stove
+full40,1.0 / 0.95,libero_goal,libero_goal_t8,0,True,111,300,5,22.8,2.15,11838,Put the bowl on the plate
+full40,1.0 / 0.95,libero_goal,libero_goal_t9,0,True,239,300,11,43.5,2.8,17481,Put the wine bottle on the rack
+full40,1.0 / 0.95,libero_object,libero_object_t0,0,True,158,280,7,29.1,2.26,12960,Pick the alphabet soup and place it in the basket
+full40,1.0 / 0.95,libero_object,libero_object_t1,0,True,149,280,7,27.4,2.09,13132,Pick the cream cheese and place it in the basket
+full40,1.0 / 0.95,libero_object,libero_object_t2,0,True,145,280,8,31.0,2.39,14002,Pick the salad dressing and place it in the basket
+full40,1.0 / 0.95,libero_object,libero_object_t3,0,False,280,280,14,52.3,2.67,19654,Pick the bbq sauce and place it in the basket
+full40,1.0 / 0.95,libero_object,libero_object_t4,0,False,280,280,14,49.1,2.45,17246,Pick the ketchup and place it in the basket
+full40,1.0 / 0.95,libero_object,libero_object_t5,0,True,148,280,7,26.5,2.15,13358,Pick the tomato sauce and place it in the basket
+full40,1.0 / 0.95,libero_object,libero_object_t6,0,True,160,280,7,28.3,2.26,12991,Pick the butter and place it in the basket
+full40,1.0 / 0.95,libero_object,libero_object_t7,0,True,160,280,8,31.0,2.54,13523,Pick the milk and place it in the basket
+full40,1.0 / 0.95,libero_object,libero_object_t8,0,True,159,280,7,29.1,2.31,13910,Pick the chocolate pudding and place it in the basket
+full40,1.0 / 0.95,libero_object,libero_object_t9,0,True,155,280,6,27.3,2.5,12509,Pick the orange juice and place it in the basket
+full40,1.0 / 0.95,libero_spatial,libero_spatial_t0,0,True,120,220,7,29.5,2.29,13409,Pick the akita black bowl between the plate and the ramekin and place it on the plate
+full40,1.0 / 0.95,libero_spatial,libero_spatial_t1,0,True,164,220,7,33.8,2.93,13854,Pick the akita black bowl next to the ramekin and place it on the plate
+full40,1.0 / 0.95,libero_spatial,libero_spatial_t2,0,True,132,220,6,25.2,2.11,12462,Pick the akita black bowl from table center and place it on the plate
+full40,1.0 / 0.95,libero_spatial,libero_spatial_t3,0,True,180,220,7,27.6,1.91,12983,Pick the akita black bowl on the cookies box and place it on the plate
+full40,1.0 / 0.95,libero_spatial,libero_spatial_t4,0,False,220,220,9,36.4,2.38,15136,Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate
+full40,1.0 / 0.95,libero_spatial,libero_spatial_t5,0,True,167,220,10,32.8,2.11,14897,Pick the akita black bowl on the ramekin and place it on the plate
+full40,1.0 / 0.95,libero_spatial,libero_spatial_t6,0,True,161,220,8,34.0,2.32,14566,Pick the akita black bowl next to the cookies box and place it on the plate
+full40,1.0 / 0.95,libero_spatial,libero_spatial_t7,0,True,176,220,6,25.5,2.21,12440,Pick the akita black bowl on the stove and place it on the plate
+full40,1.0 / 0.95,libero_spatial,libero_spatial_t8,0,True,155,220,7,29.6,2.28,13076,Pick the akita black bowl next to the plate and place it on the plate
+full40,1.0 / 0.95,libero_spatial,libero_spatial_t9,0,True,205,220,9,40.2,2.68,15534,Pick the akita black bowl on the wooden cabinet and place it on the plate
+retest,1.0 / 0.95,libero_10,libero_10_t1,1,True,463,520,16,63.7,2.7,20376,put both the cream cheese box and the butter in the basket
+retest,1.0 / 0.95,libero_10,libero_10_t1,2,True,369,520,11,47.0,2.62,16352,put both the cream cheese box and the butter in the basket
+retest,1.0 / 0.95,libero_10,libero_10_t2,1,False,520,520,18,76.1,2.98,21816,turn on the stove and put the moka pot on it
+retest,1.0 / 0.95,libero_10,libero_10_t2,2,False,520,520,20,81.8,3.24,23642,turn on the stove and put the moka pot on it
+retest,1.0 / 0.95,libero_10,libero_10_t3,1,False,520,520,20,77.1,2.86,23727,put the black bowl in the bottom drawer of the cabinet and close it
+retest,1.0 / 0.95,libero_10,libero_10_t3,2,False,520,520,25,88.0,2.32,26504,put the black bowl in the bottom drawer of the cabinet and close it
+retest,1.0 / 0.95,libero_10,libero_10_t4,1,False,520,520,40,123.8,2.42,27879,put the white mug on the left plate and put the yellow and white mug on the right plate
+retest,1.0 / 0.95,libero_10,libero_10_t4,2,True,302,520,11,53.4,2.87,16900,put the white mug on the left plate and put the yellow and white mug on the right plate
+retest,1.0 / 0.95,libero_10,libero_10_t5,1,False,520,520,33,148.5,3.14,35510,pick up the book and place it in the back compartment of the caddy
+retest,1.0 / 0.95,libero_10,libero_10_t5,2,True,138,520,8,38.6,3.63,16483,pick up the book and place it in the back compartment of the caddy
+retest,1.0 / 0.95,libero_10,libero_10_t8,1,False,520,520,23,83.5,2.71,23465,put both moka pots on the stove
+retest,1.0 / 0.95,libero_10,libero_10_t8,2,False,520,520,21,75.1,2.64,21790,put both moka pots on the stove
+retest,1.0 / 0.95,libero_10,libero_10_t9,1,False,520,520,36,132.8,2.95,30112,put the yellow and white mug in the microwave and close it
+retest,1.0 / 0.95,libero_10,libero_10_t9,2,False,520,520,27,117.4,3.31,28017,put the yellow and white mug in the microwave and close it
+retest,1.0 / 0.95,libero_goal,libero_goal_t2,1,True,127,300,7,32.4,2.82,13914,Put the wine bottle on the top of the drawer
+retest,1.0 / 0.95,libero_goal,libero_goal_t2,2,False,300,300,13,54.4,2.25,19537,Put the wine bottle on the top of the drawer
+retest,1.0 / 0.95,libero_goal,libero_goal_t3,1,False,300,300,9,41.0,2.91,15836,Open the top layer of the drawer and put the bowl inside
+retest,1.0 / 0.95,libero_goal,libero_goal_t3,2,False,300,300,11,47.8,2.84,17341,Open the top layer of the drawer and put the bowl inside
+retest,1.0 / 0.95,libero_object,libero_object_t3,1,False,280,280,15,56.4,2.74,19111,Pick the bbq sauce and place it in the basket
+retest,1.0 / 0.95,libero_object,libero_object_t3,2,True,149,280,9,32.1,2.35,13588,Pick the bbq sauce and place it in the basket
+retest,1.0 / 0.95,libero_object,libero_object_t4,1,True,152,280,8,33.3,2.69,14428,Pick the ketchup and place it in the basket
+retest,1.0 / 0.95,libero_object,libero_object_t4,2,False,280,280,14,50.1,2.47,18772,Pick the ketchup and place it in the basket
+retest,1.0 / 0.95,libero_spatial,libero_spatial_t4,1,False,220,220,6,29.1,3.0,13205,Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate
+retest,1.0 / 0.95,libero_spatial,libero_spatial_t4,2,False,220,220,9,36.4,2.38,14802,Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate
